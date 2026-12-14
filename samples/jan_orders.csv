@@ -1,0 +1,4 @@
+Order ID,Customer,Amount,Status
+A-1001,Alice Smith,"$1,200.50",paid
+A-1002,Bob Jones,$450.00,paid
+A-1003,Charlie Lee,$89.00,pending
